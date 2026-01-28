@@ -1,0 +1,13 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {background-image: url(bakgrund.png);
+    background-size: cover;
+}
+
+p {color:darkkhaki;
+    font-size: 22px;
+font-weight: bold;
+}
