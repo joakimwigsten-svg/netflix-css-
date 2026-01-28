@@ -1,13 +1,70 @@
+/*--------global----------*/
 * {
-    margin: 0px;
-    padding: 0px;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
 }
 
-body {background-image: url(bakgrund.png);
-    background-size: cover;
+body {
+font-family:Arial, Helvetica, sans-serif ;
+color: rgb(199, 197, 197);
+height: 100vh;
 }
 
-p {color:darkkhaki;
-    font-size: 22px;
-font-weight: bold;
+/*--------LAYOUT-------*/
+header {
+    height: 5rem;
+    background-color: black;
+}
+
+main {
+    height: calc(70vh - 5rem);
+    background-color: blanchedalmond;
+}
+
+section {
+    height: 30vh;
+    background-color: darkseagreen;
+}
+
+/*--------Header-------*/
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5rem;
+
+}
+
+header .logo{
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    height: 60%;
+    margin-right: 50px;
+}
+
+header .logo ul {
+   display: flex;
+   list-style-type: none;
+   gap: 20px;
+}
+
+header .logo .Aktiv {
+    font-weight: bold;
+}
+
+header .icons {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 24px;
+}
+
+header .icons p {
+    font-size: 16px;
 }
