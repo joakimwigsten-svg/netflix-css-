@@ -29,7 +29,8 @@ main {
 
 section {
     height: 30vh;
-    
+    border: 5px solid orange;
+
 }
 
 /*--------Header-------*/
@@ -166,3 +167,4 @@ main > div p {
     background-color:#444343 ;
     color: white;
 }
+/*---------------------Section-------------*/
