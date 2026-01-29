@@ -18,11 +18,12 @@ background-position: center, center;
 header {
     height: 5rem;
    background: #131313;
-background: linear-gradient(180deg, rgba(19, 19, 19, 0.858) 44%, rgba(252, 252, 252, 0.003) 100%);
+background: linear-gradient(180deg, rgba(19, 19, 19, 0.759) 44%, rgba(252, 252, 252, 0.003) 100%);
 }
 
 main {
     height: calc(70vh - 5rem);
+
     
 }
 
@@ -109,3 +110,59 @@ header .icons p {
     font-size: 12px;
 }
 
+/*-----------Main--------------*/
+main {
+    display: flex;
+    align-items: center;
+    padding-left: 5rem;
+
+}
+
+main > div {
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+main > div .netflixlogo {
+    width: 20%;
+}
+
+main > div .sttext {
+    width: 100%;
+}
+
+main > div h1 {
+    font-size: 26px;
+    font font-weight: 400;
+}
+
+main > div p {
+    font-size: 21px;
+    font-weight: 300;
+
+}
+
+.main-buttons {
+    display: flex;
+    gap: 10px;
+
+}
+
+.main-buttons button {
+    display: flex;
+    padding: 10px 40px;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.main-buttons .info-button {
+    background-color:#444343 ;
+    color: white;
+}
